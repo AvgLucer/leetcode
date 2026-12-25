@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AvgLucer/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AvgLucer/leetcode/tree/master/0268-missing-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/AvgLucer/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+| [2235-add-two-integers](https://github.com/AvgLucer/leetcode/tree/master/2235-add-two-integers) |
 ## Trie
 |  |
 | ------- |
